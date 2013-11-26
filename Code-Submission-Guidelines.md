@@ -9,4 +9,6 @@ When resolving a bug if possible create one or more test cases that confirm the 
 ### Go Format Before Submission
 Please run `go fmt` before submitting your code for review. This keeps the code clean and formatted in a consistent manner.
 
+***
+
 Again these are guidelines and are meant to keep people focused on developing the application and not worrying about spending large amounts of time cleaning up the project due to simple conventions that can neglected.
