@@ -1,4 +1,3 @@
-
 # Version 1.0
 ## To be Implemented
 * Robust Fail over solution to handle configurable retry and failure scenarios.
@@ -19,3 +18,4 @@
 * Optional Frame Compression
 * Automatic Query Preparation
 * Support for Query Tracing
+* Lightweight Transactions
