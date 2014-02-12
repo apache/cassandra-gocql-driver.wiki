@@ -19,3 +19,4 @@
 * Automatic Query Preparation
 * Support for Query Tracing
 * Lightweight Transactions
+* Simple Query Retry Policy
