@@ -4,7 +4,6 @@
 * More options for Query Distribution in cluster
 * Extensive API documentation
 * Effective unit testing so builds can be tested before release
-* Continuous Integration using an automated build system
 * Add tutorials for use the supported features of the library.
 
 ## Currently Implemented
@@ -20,3 +19,4 @@
 * Support for Query Tracing
 * Lightweight Transactions
 * Simple Query Retry Policy
+* Continuous Integration using an automated build system
